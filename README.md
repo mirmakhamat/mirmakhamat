@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Mirmaxamat 👋
 
-<!--
-**mirmakhamat/mirmakhamat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend Engineer | Python Developer
 
-Here are some ideas to get you started:
+I build backend systems, REST APIs, integrations, and scalable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- **Languages:** Python, Go, JavaScript
+- **Backend:** Django, FastAPI, Django REST Framework
+- **Databases:** PostgreSQL, SQLite, Redis
+- **Infrastructure:** Docker, Linux, Git, CI/CD
+- **Other:** REST API, Microservices, MCP, AI Integrations
+
+### What I Work On
+
+- Backend architecture and API development
+- Database design and optimization
+- Third-party service integrations
+- Deployment and infrastructure automation
+- AI-powered applications and integrations
+
+### Projects
+
+- [SQLite Viewer](https://github.com/mirmakhamat/ext-sqlite-viewer)
+- [MCP Telegram Server](https://github.com/mirmakhamat/mcp-server-telegram-bot)
+
+### Connect
+
+- GitHub: https://github.com/mirmakhamat
